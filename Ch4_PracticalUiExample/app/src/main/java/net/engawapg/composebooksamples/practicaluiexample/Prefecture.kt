@@ -182,7 +182,7 @@ val Prefectures = listOf(
         "甲府市",
         "富士山や南アルプスなど、雄大な山々に囲まれた県。ぶどうや桃などの果物の生産が盛ん。",
         "https://ja.wikipedia.org/wiki/山梨県",
-        R.drawable.yamagata,
+        R.drawable.yamanashi,
     ),
     Prefecture(
         "長野県",
