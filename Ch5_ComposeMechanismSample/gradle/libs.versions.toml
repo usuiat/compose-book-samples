@@ -8,7 +8,7 @@ espressoCore = "3.7.0"
 lifecycleRuntimeKtx = "2.10.0"
 activityCompose = "1.12.0"
 composeBom = "2025.11.01"
-navigation = "2.8.9"
+navigation = "2.9.6"
 coroutines = "1.10.2"
 
 [libraries]
